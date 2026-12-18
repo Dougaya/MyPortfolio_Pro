@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Dashboard statistique de churn</title>
+  <desc id="desc">Courbe de churn et indicateurs de fidélisation client</desc>
+  <rect width="1200" height="700" rx="32" fill="#10162b"/>
+  <rect x="55" y="48" width="1090" height="604" rx="24" fill="#151d38" stroke="#343f68" stroke-width="3"/>
+  <text x="95" y="112" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="30" font-weight="700">Analyse du churn client</text>
+  <text x="95" y="148" fill="#9aa8cf" font-family="Arial,sans-serif" font-size="18">Suivi statistique de l’attrition</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="95" y="185" width="220" height="105" rx="16" fill="#202a4b"/>
+    <text x="118" y="222" fill="#9aa8cf" font-size="16">Clients analysés</text>
+    <text x="118" y="265" fill="#ffffff" font-size="32" font-weight="700">DATASET</text>
+    <rect x="340" y="185" width="220" height="105" rx="16" fill="#202a4b"/>
+    <text x="363" y="222" fill="#9aa8cf" font-size="16">Indicateur suivi</text>
+    <text x="363" y="265" fill="#66d9ef" font-size="28" font-weight="700">CHURN</text>
+    <rect x="585" y="185" width="220" height="105" rx="16" fill="#202a4b"/>
+    <text x="608" y="222" fill="#9aa8cf" font-size="16">Lecture</text>
+    <text x="608" y="265" fill="#a78bfa" font-size="28" font-weight="700">EXPLORATOIRE</text>
+  </g>
+  <g stroke="#303b60" stroke-width="2">
+    <line x1="110" y1="540" x2="1080" y2="540"/><line x1="110" y1="460" x2="1080" y2="460"/><line x1="110" y1="380" x2="1080" y2="380"/><line x1="110" y1="300" x2="1080" y2="300"/>
+  </g>
+  <polyline points="125,500 245,470 365,485 485,405 605,430 725,350 845,375 965,300 1065,325" fill="none" stroke="#66d9ef" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#66d9ef"><circle cx="125" cy="500" r="8"/><circle cx="365" cy="485" r="8"/><circle cx="605" cy="430" r="8"/><circle cx="845" cy="375" r="8"/><circle cx="1065" cy="325" r="8"/></g>
+  <text x="112" y="590" fill="#9aa8cf" font-family="Arial,sans-serif" font-size="17">Analyse des tendances</text>
+</svg>

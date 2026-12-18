@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#060814;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1f35;stop-opacity:1" />
+    </linearGradient>
+    <style>
+      .title { font-family: system-ui, -apple-system, sans-serif; font-weight: 800; font-size: 56px; fill: #ffffff; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-weight: 500; font-size: 28px; fill: #cbd5e1; }
+      .accent { fill: #8b5cf6; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#grad)" />
+
+  <!-- Accent circle -->
+  <circle cx="1040" cy="140" r="200" fill="#8b5cf6" opacity="0.15" />
+
+  <!-- Content -->
+  <text x="120" y="260" class="title">Mohamed Dougaya TOURÉ</text>
+  <text x="120" y="310" class="title accent">Data Analyst &amp; Data Scientist</text>
+  <text x="120" y="370" class="subtitle">Mathématicien · Data &amp; IA · Conakry, Guinée</text>
+  <text x="120" y="420" class="subtitle">« Je transforme des données en informations exploitables. »</text>
+
+  <!-- Divider -->
+  <line x1="120" y1="470" x2="1080" y2="470" stroke="rgba(139, 92, 246, 0.4)" stroke-width="2" />
+
+  <text x="120" y="520" class="subtitle">Hugging Face · GitHub · Kaggle · LinkedIn</text>
+  <text x="120" y="560" class="subtitle">mohameddougaya@gmail.com</text>
+</svg>

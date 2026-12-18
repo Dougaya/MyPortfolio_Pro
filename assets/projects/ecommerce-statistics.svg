@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Dashboard statistique e-commerce</title>
+  <desc id="desc">Graphiques de ventes, panier moyen et catégories produits</desc>
+  <rect width="1200" height="700" rx="32" fill="#10162b"/>
+  <rect x="55" y="48" width="1090" height="604" rx="24" fill="#151d38" stroke="#343f68" stroke-width="3"/>
+  <text x="95" y="112" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="30" font-weight="700">Dashboard e-commerce</text>
+  <text x="95" y="148" fill="#9aa8cf" font-family="Arial,sans-serif" font-size="18">Analyse des ventes et des catégories</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="95" y="185" width="260" height="105" rx="16" fill="#202a4b"/><text x="120" y="223" fill="#9aa8cf" font-size="16">KPI principal</text><text x="120" y="265" fill="#fbbf24" font-size="28" font-weight="700">VENTES</text>
+    <rect x="380" y="185" width="260" height="105" rx="16" fill="#202a4b"/><text x="405" y="223" fill="#9aa8cf" font-size="16">Mesure</text><text x="405" y="265" fill="#34d399" font-size="28" font-weight="700">PANIER MOYEN</text>
+    <rect x="665" y="185" width="260" height="105" rx="16" fill="#202a4b"/><text x="690" y="223" fill="#9aa8cf" font-size="16">Méthode</text><text x="690" y="265" fill="#a78bfa" font-size="28" font-weight="700">EXPLORATION</text>
+  </g>
+  <g fill="#66d9ef"><rect x="135" y="465" width="72" height="75" rx="8"/><rect x="250" y="420" width="72" height="120" rx="8"/><rect x="365" y="455" width="72" height="85" rx="8"/><rect x="480" y="355" width="72" height="185" rx="8"/><rect x="595" y="395" width="72" height="145" rx="8"/><rect x="710" y="325" width="72" height="215" rx="8"/></g>
+  <g stroke="#303b60" stroke-width="2"><line x1="110" y1="540" x2="1080" y2="540"/><line x1="110" y1="380" x2="1080" y2="380"/><line x1="110" y1="300" x2="1080" y2="300"/></g>
+  <polyline points="835,490 900,445 965,460 1030,380 1090,400" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linecap="round"/>
+  <text x="112" y="590" fill="#9aa8cf" font-family="Arial,sans-serif" font-size="17">Comparaison des performances par catégorie</text>
+</svg>

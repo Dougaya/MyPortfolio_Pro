@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Dougaya TOURÉ — Data Analyst &amp; Data Scientist</title>
+  <meta name="description"
+    content="Portfolio de Mohamed Dougaya TOURÉ : Mathématicien, Data Analyst, Data Scientist et Ingénieur Machine Learning à Conakry, Guinée. Projets en Data Science, Machine Learning et IA.">
+  <meta name="author" content="Mohamed Dougaya TOURÉ">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#060814">
+
+  <!-- Open Graph (aperçu WhatsApp / LinkedIn) -->
+  <!-- Remplacez og:url par votre lien final (ex: https://mohameddougaya.vercel.app) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+
+  <!-- Données structurées JSON-LD (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mohamed Dougaya TOURÉ",
+      "jobTitle": "Data Analyst & Data Scientist",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Orange Guinée"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "UGANC (Université Gamal Abdel Nasser de Conakry)"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Conakry",
+        "addressCountry": "GN"
+      },
+      "email": "mohameddougaya@gmail.com",
+      "url": "https://mohameddougaya.me/",
+      "sameAs": [
+        "https://github.com/Dougaya",
+        "https://huggingface.co/Dougaya",
+        "https://www.kaggle.com/mohameddougayatour",
+        "https://www.linkedin.com/in/mohameddougaya/"
+      ],
+      "knowsAbout": [
+        "Data Analysis",
+        "Machine Learning",
+        "Data Science",
+        "Artificial Intelligence",
+        "Computer Vision",
+        "NLP",
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "FastAPI",
+        "Applied Mathematics"
+      ]
+    }
+  </script>
+  <meta property="og:site_name" content="Mohamed Dougaya TOURÉ — Portfolio">
+  <meta property="og:title" content="Mohamed Dougaya TOURÉ — Data Analyst &amp; Data Scientist">
+  <meta property="og:description"
+    content="Mathématicien – Data Analyst – Data Scientist – Ingénieur Machine Learning. Projets en analyse de données, Machine Learning et IA.">
+  <meta property="og:image" content="assets/og-image.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/svg+xml">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mohamed Dougaya TOURÉ — Data Analyst &amp; Data Scientist">
+  <meta name="twitter:description"
+    content="Mathématicien & Staticien – Data Analyst – Data Scientist – Ingénieur Machine Learning. Projets en analyse de données, Machine Learning et IA.">
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238B5CF6'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23fff'%3EMDT%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts : Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Initialisation instantanée du thème (sombre par défaut) -->
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio_theme");
+        var theme = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) { }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <!-- Barre de navigation fixe -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Mohamed Dougaya TOURÉ — Accueil">
+        <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-name" id="brand-name">Dougaya</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <a href="#about" class="nav-link" data-nav="about">À propos</a>
+        <a href="#experience" class="nav-link" data-nav="experience">Expérience</a>
+        <a href="#projects" class="nav-link" data-nav="projects">Projets</a>
+        <a href="#project-catalog" class="nav-link" data-nav="catalog">Catalogue</a>
+        <a href="#skills" class="nav-link" data-nav="skills">Compétences</a>
+        <a href="#education" class="nav-link" data-nav="education">Formation</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="lang-toggle" class="icon-btn lang-btn" aria-label="Passer le site en anglais">
+          <span id="lang-label">EN</span>
+        </button>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Changer le thème (clair / sombre)">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="header-cta desktop-only" id="header-cta">
+          <span id="header-cta-label">Me contacter</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+
+        <button type="button" id="mobile-menu-toggle" class="icon-btn mobile-only" aria-expanded="false"
+          aria-controls="mobile-drawer" aria-label="Ouvrir le menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Navigation mobile" hidden>
+      <a href="#about" class="mobile-nav-link" data-nav="about">À propos</a>
+      <a href="#experience" class="mobile-nav-link" data-nav="experience">Expérience</a>
+      <a href="#projects" class="mobile-nav-link" data-nav="projects">Projets</a>
+      <a href="#project-catalog" class="mobile-nav-link" data-nav="catalog">Catalogue</a>
+      <a href="#skills" class="mobile-nav-link" data-nav="skills">Compétences</a>
+      <a href="#education" class="mobile-nav-link" data-nav="education">Formation</a>
+      <a href="#languages" class="mobile-nav-link" data-nav="languages">Langues</a>
+      <a href="#contact" class="mobile-nav-link" data-nav="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO (Split 2 colonnes : texte + photo avec aura & carte code flottante) -->
+    <section class="hero section" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-data-viz" aria-hidden="true">
+        <svg viewBox="0 0 620 360" role="presentation">
+          <g class="hero-chart-grid">
+            <line x1="55" y1="285" x2="575" y2="285"></line>
+            <line x1="55" y1="225" x2="575" y2="225"></line>
+            <line x1="55" y1="165" x2="575" y2="165"></line>
+            <line x1="55" y1="105" x2="575" y2="105"></line>
+          </g>
+          <g class="hero-chart-bars">
+            <rect class="hero-chart-bar" x="85" y="220" width="28" height="65" rx="6"></rect>
+            <rect class="hero-chart-bar" x="145" y="180" width="28" height="105" rx="6"></rect>
+            <rect class="hero-chart-bar" x="205" y="235" width="28" height="50" rx="6"></rect>
+            <rect class="hero-chart-bar" x="265" y="145" width="28" height="140" rx="6"></rect>
+            <rect class="hero-chart-bar" x="325" y="195" width="28" height="90" rx="6"></rect>
+            <rect class="hero-chart-bar" x="385" y="125" width="28" height="160" rx="6"></rect>
+            <rect class="hero-chart-bar" x="445" y="155" width="28" height="130" rx="6"></rect>
+          </g>
+          <polyline class="hero-chart-line" points="75,235 145,190 215,215 285,145 355,175 425,105 495,125 555,72"></polyline>
+          <g class="hero-chart-points">
+            <circle cx="145" cy="190" r="5"></circle>
+            <circle cx="285" cy="145" r="5"></circle>
+            <circle cx="425" cy="105" r="5"></circle>
+            <circle cx="555" cy="72" r="5"></circle>
+          </g>
+          <g class="hero-scatter-plot" aria-label="Nuage de points et droite de régression">
+            <line class="regression-line" x1="88" y1="255" x2="540" y2="92"></line>
+            <circle cx="105" cy="245" r="4"></circle>
+            <circle cx="142" cy="232" r="4"></circle>
+            <circle cx="178" cy="238" r="4"></circle>
+            <circle cx="214" cy="207" r="4"></circle>
+            <circle cx="255" cy="218" r="4"></circle>
+            <circle cx="294" cy="176" r="4"></circle>
+            <circle cx="331" cy="188" r="4"></circle>
+            <circle cx="370" cy="150" r="4"></circle>
+            <circle cx="407" cy="158" r="4"></circle>
+            <circle cx="446" cy="125" r="4"></circle>
+            <circle cx="486" cy="136" r="4"></circle>
+            <circle cx="525" cy="101" r="4"></circle>
+          </g>
+        </svg>
+      </div>
+      <div class="hero-formula-viz" aria-hidden="true">
+        <span class="formula formula-one">σ(z) = 1 / (1 + e⁻ᶻ)</span>
+        <span class="formula formula-two">μ = (1 / n) Σxᵢ</span>
+        <span class="formula formula-three">A x = b</span>
+        <svg class="hero-neural-network" viewBox="0 0 220 150" role="presentation">
+          <g class="neural-links">
+            <line x1="25" y1="30" x2="105" y2="25"></line>
+            <line x1="25" y1="75" x2="105" y2="25"></line>
+            <line x1="25" y1="120" x2="105" y2="25"></line>
+            <line x1="25" y1="30" x2="105" y2="75"></line>
+            <line x1="25" y1="75" x2="105" y2="75"></line>
+            <line x1="25" y1="120" x2="105" y2="75"></line>
+            <line x1="25" y1="30" x2="105" y2="125"></line>
+            <line x1="25" y1="75" x2="105" y2="125"></line>
+            <line x1="25" y1="120" x2="105" y2="125"></line>
+            <line x1="105" y1="25" x2="195" y2="75"></line>
+            <line x1="105" y1="75" x2="195" y2="75"></line>
+            <line x1="105" y1="125" x2="195" y2="75"></line>
+          </g>
+          <g class="neural-nodes">
+            <circle cx="25" cy="30" r="6"></circle>
+            <circle cx="25" cy="75" r="6"></circle>
+            <circle cx="25" cy="120" r="6"></circle>
+            <circle cx="105" cy="25" r="7"></circle>
+            <circle cx="105" cy="75" r="7"></circle>
+            <circle cx="105" cy="125" r="7"></circle>
+            <circle cx="195" cy="75" r="9"></circle>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-layout">
+        <!-- Colonne gauche -->
+        <div class="hero-content">
+          <div class="hero-meta-row">
+            <span class="status-badge" id="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-status-text">Mathématiques Appliquées · Data &amp; IA</span>
+            </span>
+            <span class="location-pill" id="hero-location">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span id="hero-location-text">Conakry, Guinée</span>
+            </span>
+          </div>
+
+          <h1 class="hero-headline">
+            <span class="hero-greeting" id="hero-greeting">Bonjour, je suis</span>
+            <span class="hero-name gradient-text" id="hero-name">Mohamed Dougaya TOURÉ</span>
+          </h1>
+
+          <p class="hero-title" id="hero-title">
+            Mathématicien – Data Analyst – Data Scientist – Ingénieur Machine Learning
+          </p>
+
+          <p class="hero-tagline" id="hero-tagline">
+            « Je transforme des données en informations exploitables. »
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" id="hero-primary-btn">
+              <span id="hero-primary-label">Voir mes projets</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+
+            <a id="hero-cv-btn" href="assets/CV.pdf" download="CV_Mohamed_Dougaya_TOURE.pdf" class="btn btn-secondary">
+              <span id="hero-cv-label">Télécharger mon CV</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-tech-block">
+            <span class="hero-tech-label" id="hero-tech-label">Langages de programmation, technologies et outils clés</span>
+            <div class="hero-tech-strip" id="hero-tech-strip"></div>
+          </div>
+
+          <div class="hero-socials" id="hero-socials" aria-label="Liens professionnels"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-dots" aria-hidden="true"></div>
+          <div class="hero-aura" aria-hidden="true"></div>
+          <div class="hero-photo-frame">
+            <img id="hero-photo" class="hero-photo" src="assets/image_port-Picsart-BackgroundRemover.png"
+              alt="Photo de profil de Mohamed Dougaya TOURÉ" width="280" height="280" decoding="async" fetchpriority="high">
+          </div>
+          <div class="code-card" aria-label="Résumé technique">
+            <div class="code-card-header">
+              <div class="code-dots">
+                <span class="dot-red"></span>
+                <span class="dot-amber"></span>
+                <span class="dot-green"></span>
+              </div>
+              <span class="code-filename" id="code-filename">profil_data.py</span>
+            </div>
+            <pre class="code-body" id="code-body"></pre>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. À PROPOS (2 colonnes : texte + grille 2x2 de repères factuels) -->
+    <section class="section section-alt" id="about">
+      <div class="container about-layout">
+        <div class="about-left reveal">
+          <span class="section-eyebrow" id="about-eyebrow">À propos</span>
+          <h2 class="section-title" id="about-heading">Rigueur mathématique et solutions Data &amp; IA concrètes</h2>
+          <div class="about-paragraphs" id="about-body"></div>
+          <a href="#experience" class="btn btn-secondary btn-sm" id="about-cta-btn">
+            <span id="about-cta-label">Voir mon parcours</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="about-highlights reveal" id="about-highlights"></div>
+      </div>
+    </section>
+
+    <!-- 3. EXPÉRIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" id="experience-eyebrow">Parcours professionnel</span>
+          <h2 class="section-title" id="experience-heading">Expérience</h2>
+        </div>
+        <div class="experience-list" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- 4. PROJETS (Cartes numérotées avec aperçu visuel SVG data/UI) -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" id="projects-eyebrow">Réalisations sélectionnées</span>
+          <h2 class="section-title" id="projects-heading">Projets récents</h2>
+          <p class="catalog-intro" id="projects-intro"></p>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+        <div class="projects-actions" id="projects-actions"></div>
+      </div>
+    </section>
+
+    <!-- 4b. PROJETS PAR TYPE ET PAR SECTEUR (masqué tant que l'utilisateur n'ouvre pas la suite) -->
+    <section class="section" id="project-catalog" hidden>
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" id="catalog-eyebrow">Portfolio complet</span>
+          <h2 class="section-title" id="catalog-heading">Projets</h2>
+          <p class="catalog-intro" id="catalog-intro"></p>
+        </div>
+        <div class="catalog-filters" id="catalog-filters" role="tablist"></div>
+        <div class="catalog-types" id="catalog-types"></div>
+      </div>
+    </section>
+
+    <!-- 5. COMPÉTENCES (Catégories avec icônes & pastilles) -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" id="skills-eyebrow">Compétences techniques</span>
+          <h2 class="section-title" id="skills-heading">Domaines &amp; Outils</h2>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. FORMATION ET CERTIFICATIONS -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" id="education-eyebrow">Parcours académique &amp; certifications</span>
+          <h2 class="section-title" id="education-heading">Formation et certifications</h2>
+        </div>
+        <ol class="timeline" id="education-timeline"></ol>
+      </div>
+    </section>
+
+    <!-- 7. LANGUES -->
+    <section class="section section-alt" id="languages">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" id="languages-eyebrow">Communication</span>
+          <h2 class="section-title" id="languages-heading">Langues</h2>
+        </div>
+        <div class="languages-grid" id="languages-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-eyebrow" id="contact-eyebrow">Échangeons ensemble</span>
+          <h2 class="section-title" id="contact-heading">Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info-card reveal">
+            <p class="contact-intro" id="contact-intro"></p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <span class="contact-detail-label" id="contact-email-label">Email</span>
+                <div class="contact-email-row">
+                  <a href="mailto:mohameddougaya@gmail.com" class="contact-email-link" id="contact-email-link">
+                    mohameddougaya@gmail.com
+                  </a>
+                  <button type="button" class="copy-btn" id="copy-email-btn">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span id="copy-email-label">Copier</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="contact-detail-label" id="contact-location-label">Localisation</span>
+                <p class="contact-detail-value" id="contact-location-value">Conakry, Guinée</p>
+              </div>
+
+              <div class="contact-detail-item">
+                <span class="contact-detail-label" id="contact-profiles-label">Suivez mes travaux</span>
+                <div class="contact-profiles" id="contact-profiles"></div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name" id="form-name-label">Nom complet</label>
+                <input type="text" id="form-name" name="name" required autocomplete="name"
+                  placeholder="Votre nom ou institution">
+              </div>
+              <div class="form-group">
+                <label for="form-email" id="form-email-label">Votre email</label>
+                <input type="email" id="form-email" name="email" required autocomplete="email"
+                  placeholder="nom@institution.com">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject" id="form-subject-label">Objet</label>
+              <input type="text" id="form-subject" name="subject" required
+                placeholder="Échange à propos de votre profil Data &amp; IA">
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" id="form-message-label">Message</label>
+              <textarea id="form-message" name="message" rows="4" required
+                placeholder="Écrivez votre message..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+              <span id="form-submit-label">Envoyer le message</span>
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" id="footer-copy">© 2026 Mohamed Dougaya TOURÉ. Tous droits réservés.</p>
+      <a href="#hero" class="footer-top" id="footer-top">
+        <span id="footer-top-label">Haut de page</span>
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Notification toast discrète -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+
+</html>

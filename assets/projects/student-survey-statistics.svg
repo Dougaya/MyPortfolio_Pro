@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Visualisation statistique d’une enquête étudiante</title>
+  <desc id="desc">Graphiques de répartition et de réponses à une enquête</desc>
+  <rect width="1200" height="700" rx="32" fill="#10162b"/>
+  <rect x="55" y="48" width="1090" height="604" rx="24" fill="#151d38" stroke="#343f68" stroke-width="3"/>
+  <text x="95" y="112" fill="#f4f7ff" font-family="Arial,sans-serif" font-size="30" font-weight="700">Enquête étudiants</text>
+  <text x="95" y="148" fill="#9aa8cf" font-family="Arial,sans-serif" font-size="18">Répartition des réponses collectées</text>
+  <circle cx="300" cy="390" r="135" fill="none" stroke="#303b60" stroke-width="48"/>
+  <path d="M300 255 A135 135 0 0 1 421 450" fill="none" stroke="#66d9ef" stroke-width="48"/>
+  <path d="M421 450 A135 135 0 0 1 210 480" fill="none" stroke="#a78bfa" stroke-width="48"/>
+  <path d="M210 480 A135 135 0 0 1 300 255" fill="none" stroke="#34d399" stroke-width="48"/>
+  <g font-family="Arial,sans-serif" font-size="19" fill="#dce5ff"><circle cx="550" cy="300" r="8" fill="#66d9ef"/><text x="575" y="307">Répartition des profils</text><circle cx="550" cy="360" r="8" fill="#a78bfa"/><text x="575" y="367">Réponses principales</text><circle cx="550" cy="420" r="8" fill="#34d399"/><text x="575" y="427">Autres réponses</text></g>
+  <g fill="#66d9ef"><rect x="550" y="500" width="70" height="45" rx="6"/><rect x="650" y="460" width="70" height="85" rx="6"/><rect x="750" y="410" width="70" height="135" rx="6"/><rect x="850" y="370" width="70" height="175" rx="6"/></g>
+  <text x="95" y="590" fill="#9aa8cf" font-family="Arial,sans-serif" font-size="17">Collecte structurée et analyse exploratoire</text>
+</svg>
