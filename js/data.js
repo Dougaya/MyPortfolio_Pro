@@ -392,9 +392,9 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   description: "Classification d'images avec CNN sur CIFAR-10 (10 catégories). Résultat : 77 % d'accuracy sur les données de test. Technologies : Python, TensorFlow/Keras, Gradio.",
                   tags: ["Classification", "CIFAR-10", "Computer Vision"],
                   link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/tree/main/Image_classification_using_cnn_cifar10_Dataset",
-                  linkLabel: "Voir le dossier",
+                  linkLabel: "Voir Notebook",
                   link2: "https://huggingface.co/spaces/Dougaya/Classificateur_CIFAR-10",
-                  linkLabel2: "Voir le Space"
+                  linkLabel2: "Voir Space"
                 },
                 {
                   title: "Verification Souscrire Ou Pas",
@@ -993,9 +993,9 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   description: "Image classification with CNN on CIFAR-10 (10 categories). Result: 77% accuracy on test data. Technologies: Python, TensorFlow/Keras, Gradio.",
                   tags: ["Classification", "CIFAR-10", "Computer Vision"],
                   link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/tree/main/Image_classification_using_cnn_cifar10_Dataset",
-                  linkLabel: "View Folder",
+                  linkLabel: "View Notebook",
                   link2: "https://huggingface.co/spaces/Dougaya/Classificateur_CIFAR-10",
-                  linkLabel2: "Open Space"
+                  linkLabel2: "View Space"
                 },
                 {
                   title: "Subscription Prediction",
