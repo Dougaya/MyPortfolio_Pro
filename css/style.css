@@ -1345,6 +1345,7 @@ button {
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--accent);
+  white-space: nowrap;
 }
 
 .project-link:hover {
