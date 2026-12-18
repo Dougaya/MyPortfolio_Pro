@@ -848,7 +848,7 @@ button {
 }
 
 .hero-socials {
-  display: flex;
+  display: none !important;
   flex-wrap: wrap;
   align-items: center;
   gap: 10px;

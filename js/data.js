@@ -218,6 +218,7 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
         {
           number: "05",
           visual: "ml-chart",
+          image: "assets/projects/knn-car-classification.svg",
           title: "Classification de voitures avec KNN",
           period: "07/2026",
           description:
@@ -272,6 +273,7 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                 {
                   title: "Classification de voitures avec KNN",
                   visual: "ml-chart",
+                  image: "assets/projects/knn-car-classification.svg",
                   period: "07/2026",
                   description:
                     "Développement d'un modèle de Machine Learning permettant de classifier des véhicules (neufs ou d'occasion) à partir de leurs caractéristiques. Résultats : 78 % d'accuracy avec K = 23 (optimisation GridSearchCV).",
@@ -820,6 +822,7 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
         {
           number: "05",
           visual: "ml-chart",
+          image: "assets/projects/knn-car-classification.svg",
           title: "Car Classification with KNN",
           period: "07/2026",
           description:
@@ -869,6 +872,7 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                 {
                   title: "Car Classification with KNN",
                   visual: "ml-chart",
+                  image: "assets/projects/knn-car-classification.svg",
                   period: "07/2026",
                   description:
                     "Development of a Machine Learning model to classify vehicles (new or used) based on their characteristics. Results: 78% accuracy with K = 23 (GridSearchCV optimization).",
