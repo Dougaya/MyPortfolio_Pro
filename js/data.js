@@ -389,10 +389,12 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   title: "Classificateur CIFAR-10",
                   visual: "huggingface",
                   period: "2025",
-                  description: "Classification d'une image parmi les 10 catégories du jeu de données CIFAR-10.",
+                  description: "Classification d'images avec CNN sur CIFAR-10 (10 catégories). Résultat : 77 % d'accuracy sur les données de test. Technologies : Python, TensorFlow/Keras, Gradio.",
                   tags: ["Classification", "CIFAR-10", "Computer Vision"],
-                  link: "https://huggingface.co/spaces/Dougaya/Classificateur_CIFAR-10",
-                  linkLabel: "Ouvrir le Space"
+                  link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/tree/main/Image_classification_using_cnn_cifar10_Dataset",
+                  linkLabel: "Voir le dossier",
+                  link2: "https://huggingface.co/spaces/Dougaya/Classificateur_CIFAR-10",
+                  linkLabel2: "Voir le Space"
                 },
                 {
                   title: "Verification Souscrire Ou Pas",
@@ -988,10 +990,12 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   title: "CIFAR-10 Classifier",
                   visual: "huggingface",
                   period: "2025",
-                  description: "Classify an image into one of the 10 CIFAR-10 categories.",
+                  description: "Image classification with CNN on CIFAR-10 (10 categories). Result: 77% accuracy on test data. Technologies: Python, TensorFlow/Keras, Gradio.",
                   tags: ["Classification", "CIFAR-10", "Computer Vision"],
-                  link: "https://huggingface.co/spaces/Dougaya/Classificateur_CIFAR-10",
-                  linkLabel: "Open Space"
+                  link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/tree/main/Image_classification_using_cnn_cifar10_Dataset",
+                  linkLabel: "View Folder",
+                  link2: "https://huggingface.co/spaces/Dougaya/Classificateur_CIFAR-10",
+                  linkLabel2: "Open Space"
                 },
                 {
                   title: "Subscription Prediction",

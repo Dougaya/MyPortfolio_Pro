@@ -521,7 +521,17 @@
         link.appendChild(document.createTextNode(project.linkLabel || t.projects.viewLinkLabel));
         link.appendChild(createSvgIcon("external"));
         footer.appendChild(link);
-      } else {
+      }
+      if (project.link2) {
+        const link2 = el("a", "project-link");
+        link2.href = project.link2;
+        link2.target = "_blank";
+        link2.rel = "noopener noreferrer";
+        link2.appendChild(document.createTextNode(project.linkLabel2 || t.projects.viewLinkLabel));
+        link2.appendChild(createSvgIcon("external"));
+        footer.appendChild(link2);
+      }
+      if (!project.link) {
         const link = el("a", "project-link project-link-muted");
         link.href = "#contact";
         link.appendChild(document.createTextNode(t.projects.requestDetailsLabel));
@@ -783,13 +793,24 @@
       link.appendChild(document.createTextNode(project.linkLabel || labels.viewLinkLabel));
       link.appendChild(createSvgIcon("external"));
       footer.appendChild(link);
+    }
+    if (project.link2) {
+      const link2 = el("a", "project-link");
+      link2.href = project.link2;
+      link2.target = "_blank";
+      link2.rel = "noopener noreferrer";
+      link2.appendChild(document.createTextNode(project.linkLabel2 || labels.viewLinkLabel));
+      link2.appendChild(createSvgIcon("external"));
+      footer.appendChild(link2);
       return;
     }
-    const link = el("a", "project-link project-link-muted");
-    link.href = "#contact";
-    link.appendChild(document.createTextNode(labels.requestDetailsLabel));
-    link.appendChild(createSvgIcon("arrow-right"));
-    footer.appendChild(link);
+    if (!project.link) {
+      const link = el("a", "project-link project-link-muted");
+      link.href = "#contact";
+      link.appendChild(document.createTextNode(labels.requestDetailsLabel));
+      link.appendChild(createSvgIcon("arrow-right"));
+      footer.appendChild(link);
+    }
   }
 
   function renderCatalog(t) {
