@@ -221,7 +221,7 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
           title: "Classification de voitures avec KNN",
           period: "07/2026",
           description:
-            "Développement d'un modèle de Machine Learning permettant de classifier des véhicules (neufs ou d'occasion) à partir de leurs caractéristiques.",
+            "Développement d'un modèle de Machine Learning permettant de classifier des véhicules (neufs ou d'occasion) à partir de leurs caractéristiques. Résultats : 78 % d'accuracy avec K = 23 (optimisation GridSearchCV).",
           tags: ["Python", "Scikit-learn", "KNN", "Machine Learning", "GridSearchCV"],
           link: "",
           linkLabel: ""
@@ -274,7 +274,7 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   visual: "ml-chart",
                   period: "07/2026",
                   description:
-                    "Développement d'un modèle de Machine Learning permettant de classifier des véhicules (neufs ou d'occasion) à partir de leurs caractéristiques.",
+                    "Développement d'un modèle de Machine Learning permettant de classifier des véhicules (neufs ou d'occasion) à partir de leurs caractéristiques. Résultats : 78 % d'accuracy avec K = 23 (optimisation GridSearchCV).",
                   tags: ["Python", "Scikit-learn", "KNN", "Machine Learning", "GridSearchCV"],
                   link: "",
                   linkLabel: ""
@@ -823,7 +823,7 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
           title: "Car Classification with KNN",
           period: "07/2026",
           description:
-            "Development of a Machine Learning model to classify vehicles (new or used) based on their characteristics.",
+            "Development of a Machine Learning model to classify vehicles (new or used) based on their characteristics. Results: 78% accuracy with K = 23 (GridSearchCV optimization).",
           tags: ["Python", "Scikit-learn", "KNN", "Machine Learning", "GridSearchCV"],
           link: "",
           linkLabel: ""
@@ -871,7 +871,7 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   visual: "ml-chart",
                   period: "07/2026",
                   description:
-                    "Development of a Machine Learning model to classify vehicles (new or used) based on their characteristics.",
+                    "Development of a Machine Learning model to classify vehicles (new or used) based on their characteristics. Results: 78% accuracy with K = 23 (GridSearchCV optimization).",
                   tags: ["Python", "Scikit-learn", "KNN", "Machine Learning", "GridSearchCV"],
                   link: "",
                   linkLabel: ""
