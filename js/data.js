@@ -420,8 +420,10 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   period: "2025",
                   description: "Conversion de texte en parole dans plusieurs langues.",
                   tags: ["Text-to-Speech", "Audio", "Multilingue"],
-                  link: "https://huggingface.co/spaces/Dougaya/TEXT_TO_SPEEAK",
-                  linkLabel: "Ouvrir le Space"
+                  link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/tree/main/Text_to_Speech_CF",
+                  linkLabel: "Voir Notebook",
+                  link2: "https://huggingface.co/spaces/Dougaya/TEXT_TO_SPEEAK",
+                  linkLabel2: "Voir Space"
                 },
                 {
                   title: "Prix voiture - prédiction",
@@ -1021,8 +1023,10 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   period: "2025",
                   description: "Convert text to speech in several languages.",
                   tags: ["Text-to-Speech", "Audio", "Multilingual"],
-                  link: "https://huggingface.co/spaces/Dougaya/TEXT_TO_SPEEAK",
-                  linkLabel: "Open Space"
+                  link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/tree/main/Text_to_Speech_CF",
+                  linkLabel: "View Notebook",
+                  link2: "https://huggingface.co/spaces/Dougaya/TEXT_TO_SPEEAK",
+                  linkLabel2: "View Space"
                 },
                 {
                   title: "Car Price Prediction",
