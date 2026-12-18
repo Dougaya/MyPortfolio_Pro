@@ -223,8 +223,8 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
           description:
             "Développement d'un modèle de Machine Learning permettant de classifier des véhicules (neufs ou d'occasion) à partir de leurs caractéristiques. Résultats : 78 % d'accuracy avec K = 23 (optimisation GridSearchCV).",
           tags: ["Python", "Scikit-learn", "KNN", "Machine Learning", "GridSearchCV"],
-          link: "",
-          linkLabel: ""
+          link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/blob/main/classification-knn-cars/Copie_de_Clas_KNN_on_Car_Data.ipynb",
+          linkLabel: "Voir le notebook"
         },
       ]
     },
@@ -276,8 +276,8 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   description:
                     "Développement d'un modèle de Machine Learning permettant de classifier des véhicules (neufs ou d'occasion) à partir de leurs caractéristiques. Résultats : 78 % d'accuracy avec K = 23 (optimisation GridSearchCV).",
                   tags: ["Python", "Scikit-learn", "KNN", "Machine Learning", "GridSearchCV"],
-                  link: "",
-                  linkLabel: ""
+                  link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/blob/main/classification-knn-cars/Copie_de_Clas_KNN_on_Car_Data.ipynb",
+                  linkLabel: "Voir le notebook"
                 }
               ]
             },
@@ -825,8 +825,8 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
           description:
             "Development of a Machine Learning model to classify vehicles (new or used) based on their characteristics. Results: 78% accuracy with K = 23 (GridSearchCV optimization).",
           tags: ["Python", "Scikit-learn", "KNN", "Machine Learning", "GridSearchCV"],
-          link: "",
-          linkLabel: ""
+          link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/blob/main/classification-knn-cars/Copie_de_Clas_KNN_on_Car_Data.ipynb",
+          linkLabel: "View Notebook"
         },
       ]
     },
@@ -873,8 +873,8 @@ photoPath: "assets/image_port-Picsart-BackgroundRemover.png",
                   description:
                     "Development of a Machine Learning model to classify vehicles (new or used) based on their characteristics. Results: 78% accuracy with K = 23 (GridSearchCV optimization).",
                   tags: ["Python", "Scikit-learn", "KNN", "Machine Learning", "GridSearchCV"],
-                  link: "",
-                  linkLabel: ""
+                  link: "https://github.com/Dougaya/NoteBook_Project_ML_by_Dougaya/blob/main/classification-knn-cars/Copie_de_Clas_KNN_on_Car_Data.ipynb",
+                  linkLabel: "View Notebook"
                 }
               ]
             },
