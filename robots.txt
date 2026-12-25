@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://my-portfolio-pro-dun.vercel.app/sitemap.xml
+Sitemap: https://dougayatoure.vercel.app/sitemap.xml
