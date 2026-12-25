@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohameddougaya.me/sitemap.xml
+Sitemap: https://my-portfolio-pro-dun.vercel.app/sitemap.xml
